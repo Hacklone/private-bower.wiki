@@ -1,3 +1,3 @@
 Welcome to the private-bower wiki!
 
-[TestThings]
+[Installing as an Upstart Service on Ubuntu](InstallingOnUbuntu)
